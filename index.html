@@ -1,0 +1,1202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日日烧_烧肉酒场探店指南_日式烧肉品类与吃法</title>
+<meta name="description" content="日日烧是一档专注日式烧肉与酒场的视频内容品牌，提供和牛部位解析、烧肉店探店实录、炭火烤制技巧、酱汁与配酒搭配，以及全国烧肉店榜单与新品动态，适合想认真吃一顿好烧肉的人。">
+<meta name="keywords" content="日式烧肉,和牛部位,炭火烤肉,烧肉酒场,烤肉探店">
+<style>
+:root{
+  --bg:#14100e;
+  --bg-soft:#1c1714;
+  --panel:#231c18;
+  --panel-2:#2b221d;
+  --line:#3a2e27;
+  --line-soft:#302620;
+  --text:#f2e9e1;
+  --text-2:#c9b8ab;
+  --text-3:#94806f;
+  --ember:#e8642f;
+  --ember-2:#ff8a4c;
+  --gold:#d9a441;
+  --green:#7fae6a;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --ann-h:38px;
+  --head-h:64px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ann-h) + var(--head-h) + 12px)}
+body{
+  margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 80% -120px,rgba(232,100,47,.18),transparent 70%);
+  background-repeat:no-repeat;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--ember-2);outline-offset:3px;border-radius:4px}
+
+/* ============ 公告条 + 页头 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.announce{
+  height:var(--ann-h);display:flex;align-items:center;justify-content:center;gap:14px;
+  background:linear-gradient(90deg,#8c3a1c,#c4501f 45%,#8c3a1c);
+  color:#fff5ee;font-size:12.5px;letter-spacing:.2px;padding:0 16px;
+  overflow:hidden;white-space:nowrap;
+}
+.announce b{color:#ffd9a8;font-weight:700}
+.announce .dot{width:6px;height:6px;border-radius:50%;background:#ffd9a8;flex:0 0 auto;box-shadow:0 0 0 3px rgba(255,217,168,.22)}
+.announce .ann-tag{background:rgba(0,0,0,.28);border-radius:999px;padding:1px 9px;font-size:11px;flex:0 0 auto}
+.announce a{text-decoration:underline;text-underline-offset:3px;color:#ffe6cd;flex:0 0 auto}
+.site-head{
+  height:var(--head-h);background:rgba(20,16,14,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1360px;margin:0 auto;height:100%;padding:0 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand svg{width:34px;height:34px}
+.brand-text{font-size:20px;font-weight:800;letter-spacing:1px}
+.brand-text em{font-style:normal;color:var(--ember-2)}
+.main-nav{display:flex;gap:2px;flex:1 1 auto;overflow:hidden}
+.main-nav a{
+  padding:7px 11px;border-radius:8px;font-size:13.5px;color:var(--text-2);
+  white-space:nowrap;transition:.18s;
+}
+.main-nav a:hover{color:var(--text);background:var(--panel-2)}
+.head-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{display:flex;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 4px 3px 12px}
+.search-box input{
+  background:transparent;border:0;color:var(--text);font-size:13px;width:132px;padding:4px 0;outline:none;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box button{
+  border:0;background:var(--ember);color:#fff;border-radius:999px;
+  width:28px;height:28px;cursor:pointer;font-size:13px;line-height:1;
+}
+.search-box button:hover{background:var(--ember-2)}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-2);
+  border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--ember);color:var(--ember-2)}
+.nav-toggle{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);
+  border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+
+/* ============ 布局 ============ */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.layout{display:grid;grid-template-columns:186px minmax(0,1fr) 262px;gap:26px;padding:26px 0 40px}
+.chan-col{position:relative}
+.chan-sticky{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 16px)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:14px 14px 12px;margin-bottom:16px;
+}
+.side-title{
+  font-size:12px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;
+  margin:0 0 10px;font-weight:700;
+}
+.chan-list{list-style:none;margin:0;padding:0}
+.chan-list li{margin:0 0 2px}
+.chan-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  padding:7px 9px;border-radius:8px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.chan-list a:hover{background:var(--panel-2);color:var(--ember-2)}
+.chan-list .cnt{font-size:11px;color:var(--text-3)}
+.side-note{font-size:12.5px;color:var(--text-3);line-height:1.7;margin:0}
+
+/* 主栏 */
+.main-col{min-width:0}
+.section{margin-bottom:34px;scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 16px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px;border-bottom:1px solid var(--line-soft);padding-bottom:10px}
+.sec-head h2{font-size:19px;letter-spacing:.4px}
+.sec-head .sub{font-size:12.5px;color:var(--text-3)}
+.sec-kicker{font-size:11.5px;letter-spacing:2px;color:var(--ember-2);font-weight:700;margin-bottom:4px;display:block}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;border-radius:var(--radius);
+  background:linear-gradient(140deg,#2a1b13 0%,#1d1512 60%,#191210 100%);
+  border:1px solid var(--line);padding:34px 34px 30px;margin-bottom:34px;
+}
+.hero::after{
+  content:"";position:absolute;right:-60px;top:-70px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,100,47,.34),transparent 66%);pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:28px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:12px}
+.hero-tag::before{content:"";width:22px;height:2px;background:var(--ember)}
+.hero h1{font-size:clamp(30px,4.4vw,44px);letter-spacing:2px;margin-bottom:12px}
+.hero h1 span{color:var(--ember-2)}
+.hero-desc{font-size:14.5px;color:var(--text-2);max-width:560px;margin-bottom:18px}
+.hero-desc b{color:var(--text)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.btn-primary{
+  display:inline-block;background:linear-gradient(120deg,var(--ember),#c9501f);color:#fff;
+  border-radius:999px;padding:9px 22px;font-size:14px;font-weight:600;
+  box-shadow:0 6px 18px rgba(232,100,47,.28);border:0;cursor:pointer;
+}
+.btn-primary:hover{filter:brightness(1.1)}
+.btn-line{
+  display:inline-block;border:1px solid var(--line);color:var(--text-2);
+  border-radius:999px;padding:9px 20px;font-size:14px;
+}
+.btn-line:hover{border-color:var(--ember);color:var(--ember-2)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line-soft);padding-top:14px}
+.hero-stats div{font-size:12px;color:var(--text-3)}
+.hero-stats b{display:block;font-size:19px;color:var(--text);letter-spacing:.5px;font-weight:800}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block}
+
+/* ============ 概览 ============ */
+.overview{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:22px 24px;
+}
+.overview p{color:var(--text-2);font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--text);font-weight:700}
+
+/* ============ 精选卡片 ============ */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:#5a4133;transform:translateY(-2px);box-shadow:var(--shadow)}
+.card figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;background:#2a211c}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover figure img{transform:scale(1.05)}
+.card figcaption{
+  position:absolute;left:8px;top:8px;background:rgba(0,0,0,.66);color:#ffd6b8;
+  font-size:11px;border-radius:6px;padding:2px 8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15.5px;margin-bottom:6px}
+.card-body .desc{font-size:12.8px;color:var(--text-2);line-height:1.65;margin-bottom:10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{
+  font-size:11px;color:var(--text-2);background:var(--panel-2);border:1px solid var(--line-soft);
+  border-radius:5px;padding:1px 7px;
+}
+.tag.hot{color:var(--ember-2);border-color:rgba(232,100,47,.4);background:rgba(232,100,47,.12)}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--text-3);border-top:1px dashed var(--line-soft);padding-top:8px}
+.score{color:var(--gold);font-weight:700;font-size:13px}
+
+/* ============ 最新更新列表 ============ */
+.update-list{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.update-list li{
+  margin:0;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:11px 16px;border-bottom:1px solid var(--line-soft);font-size:13.5px;
+}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:var(--panel-2)}
+.up-time{font-size:11.5px;color:var(--ember-2);font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.up-name{color:var(--text);font-weight:600}
+.up-desc{color:var(--text-3);font-size:12.5px;font-weight:400;margin-left:6px}
+.up-badge{font-size:11px;color:var(--text-3);border:1px solid var(--line);border-radius:5px;padding:1px 7px;white-space:nowrap}
+.up-badge.new{color:var(--green);border-color:rgba(127,174,106,.4)}
+
+/* ============ 分类筛选 ============ */
+.cat-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.cat-btn{
+  border:1px solid var(--line);background:var(--panel);color:var(--text-2);
+  border-radius:999px;padding:6px 15px;font-size:13px;cursor:pointer;transition:.16s;
+}
+.cat-btn:hover{border-color:var(--ember);color:var(--ember-2)}
+.cat-btn.active{background:var(--ember);border-color:var(--ember);color:#fff;font-weight:600}
+.filter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.filter-item{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:12px 14px;
+}
+.filter-item h3{font-size:14px;margin-bottom:4px}
+.filter-item p{font-size:12.5px;color:var(--text-3);margin:0}
+.empty-tip{display:none;color:var(--text-3);font-size:13px;padding:16px;border:1px dashed var(--line);border-radius:var(--radius-sm)}
+
+/* ============ 深度解析 ============ */
+.article{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.article h3{font-size:16px;color:var(--gold);margin:22px 0 8px;padding-left:11px;border-left:3px solid var(--ember)}
+.article h3:first-of-type{margin-top:6px}
+.article p{color:var(--text-2);font-size:14.5px}
+.article ul{color:var(--text-2);font-size:14.5px}
+.article li b{color:var(--text)}
+.callout{
+  background:rgba(232,100,47,.09);border:1px solid rgba(232,100,47,.28);border-radius:var(--radius-sm);
+  padding:12px 16px;font-size:13.5px;color:#ffd2b6;margin:14px 0;
+}
+.cmp{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0 4px;display:block;overflow-x:auto}
+.cmp th,.cmp td{border:1px solid var(--line-soft);padding:8px 11px;text-align:left;color:var(--text-2)}
+.cmp th{background:var(--panel-2);color:var(--text);font-weight:600;white-space:nowrap}
+.cmp td:first-child{color:var(--text);font-weight:600;white-space:nowrap}
+
+/* ============ 体验路径 ============ */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{
+  counter-increment:s;position:relative;padding:0 0 18px 46px;margin:0;color:var(--text-2);font-size:14px;
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;
+  background:var(--panel-2);border:1px solid var(--line);color:var(--ember-2);
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;
+}
+.steps li::after{
+  content:"";position:absolute;left:14px;top:30px;bottom:2px;width:1px;background:var(--line-soft);
+}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child::after{display:none}
+.steps li b{color:var(--text);display:block;margin-bottom:2px;font-size:14.5px}
+
+/* ============ FAQ ============ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  margin-bottom:9px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:13px 16px;font-size:14px;font-weight:600;color:var(--text);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--ember-2);font-size:18px;font-weight:400;flex:0 0 auto;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{border-bottom:1px solid var(--line-soft)}
+.faq .ans{padding:12px 16px;font-size:13.5px;color:var(--text-2);margin:0}
+
+/* ============ 评论 ============ */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:12px 14px}
+.cmt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;flex:0 0 auto}
+.cmt-name{font-size:12.5px;color:var(--text);font-weight:600}
+.cmt-meta{font-size:11px;color:var(--text-3);margin-left:auto}
+.cmt p{font-size:13px;color:var(--text-2);margin:0;line-height:1.65}
+.cmt .ref{color:var(--ember-2)}
+
+/* ============ 资讯 ============ */
+.news-list{display:grid;gap:12px}
+.news{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;background:var(--panel);
+  border:1px solid var(--line-soft);border-radius:var(--radius-sm);overflow:hidden}
+.news img{width:132px;height:100%;min-height:92px;object-fit:cover}
+.news-body{padding:11px 14px 11px 0}
+.news-body h3{font-size:14.5px;margin-bottom:4px}
+.news-body p{font-size:12.8px;color:var(--text-3);margin:0}
+.news-date{font-size:11.5px;color:var(--ember-2);letter-spacing:.5px}
+
+/* ============ 相关推荐标签索引 ============ */
+.rel-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rel-tags a{
+  font-size:13px;color:var(--text-2);background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:999px;padding:6px 14px;transition:.16s;
+}
+.rel-tags a:hover{border-color:var(--ember);color:var(--ember-2);background:var(--panel-2)}
+
+/* ============ 榜单 ============ */
+.rank-list{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.rank-list li{display:grid;grid-template-columns:34px minmax(0,1fr) 62px;gap:12px;align-items:center;
+  padding:10px 16px;border-bottom:1px solid var(--line-soft);margin:0;font-size:13.5px}
+.rank-list li:last-child{border-bottom:0}
+.rank-no{font-weight:800;font-size:15px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.rank-list li:nth-child(1) .rank-no{color:var(--gold)}
+.rank-list li:nth-child(2) .rank-no{color:#c8c8c8}
+.rank-list li:nth-child(3) .rank-no{color:#c18452}
+.rank-name b{display:block;color:var(--text);font-weight:600}
+.rank-name span{font-size:12px;color:var(--text-3)}
+.rank-bar{height:5px;border-radius:3px;background:var(--line-soft);overflow:hidden}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ember),var(--gold));border-radius:3px}
+
+/* ============ 右侧栏 ============ */
+.right-col{min-width:0}
+.hot-list{list-style:none;margin:0;padding:0;counter-reset:h}
+.hot-list li{counter-increment:h;margin:0;padding:7px 0;border-bottom:1px dashed var(--line-soft);font-size:13px;display:flex;gap:9px;align-items:flex-start}
+.hot-list li:last-child{border-bottom:0}
+.hot-list li::before{
+  content:counter(h);flex:0 0 18px;height:18px;border-radius:4px;background:var(--panel-2);
+  color:var(--text-3);font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.hot-list li:nth-child(-n+3)::before{background:var(--ember);color:#fff}
+.hot-list a{color:var(--text-2);line-height:1.5}
+.hot-list a:hover{color:var(--ember-2)}
+.hot-list .hl-tag{display:block;font-size:11px;color:var(--text-3)}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:1px solid var(--line-soft)}
+.timeline li{margin:0 0 13px;position:relative;font-size:12.8px;color:var(--text-2)}
+.timeline li::before{content:"";position:absolute;left:-19px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--ember);box-shadow:0 0 0 3px rgba(232,100,47,.16)}
+.timeline time{display:block;font-size:11px;color:var(--text-3);letter-spacing:.4px;margin-bottom:1px}
+.quote-card{background:linear-gradient(150deg,var(--panel-2),var(--panel));border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:16px;font-size:13px;color:var(--text-2);position:relative}
+.quote-card::before{content:"“";position:absolute;left:10px;top:-6px;font-size:44px;color:rgba(232,100,47,.32);font-family:Georgia,serif}
+.quote-card p{margin:0 0 8px;padding-left:14px}
+.quote-card cite{font-style:normal;font-size:11.5px;color:var(--text-3);padding-left:14px;display:block}
+
+/* ============ 页尾 ============ */
+.site-foot{background:#100d0b;border-top:1px solid var(--line);padding:36px 0 26px;margin-top:10px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px;margin-bottom:26px}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.foot-brand svg{width:30px;height:30px}
+.foot-brand span{font-size:18px;font-weight:800;letter-spacing:1px}
+.foot-desc{font-size:12.8px;color:var(--text-3);line-height:1.75;max-width:300px;margin:0}
+.foot-col h4{font-size:12.5px;color:var(--gold);letter-spacing:1.5px;margin-bottom:10px}
+.foot-col ul{list-style:none;margin:0;padding:0}
+.foot-col li{margin-bottom:6px}
+.foot-col a{font-size:12.8px;color:var(--text-3)}
+.foot-col a:hover{color:var(--ember-2)}
+.foot-bottom{border-top:1px solid var(--line-soft);padding-top:16px;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;font-size:11.8px;color:var(--text-3)}
+.foot-bottom p{margin:0}
+
+/* 返回顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:50;width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--line);background:rgba(35,28,24,.92);color:var(--text-2);
+  cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{border-color:var(--ember);color:var(--ember-2)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 236px;gap:20px}
+  .main-nav a{padding:6px 8px;font-size:13px}
+  .search-box input{width:104px}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:22px}
+  .chan-col{grid-column:1/-1}
+  .chan-sticky{position:static}
+  .chan-col .side-card{margin-bottom:0}
+  .chan-list{display:flex;flex-wrap:wrap;gap:4px}
+  .chan-list li{margin:0}
+  .chan-list a{background:var(--panel);border:1px solid var(--line-soft);border-radius:999px;padding:5px 12px;font-size:12.5px}
+  .chan-list .cnt{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr) 190px;gap:20px}
+  .main-nav{display:none}
+  .nav-toggle{display:inline-block}
+  .main-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:var(--head-h);flex-wrap:wrap;
+    background:#1a1512;border-bottom:1px solid var(--line);padding:10px 16px;gap:6px;
+  }
+  .head-inner{position:relative}
+}
+@media (max-width:740px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:18px}
+  .right-col{order:3}
+  .hero{padding:24px 20px}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-art{max-width:230px;margin:0 auto}
+  .hero-stats{gap:18px}
+  .article{padding:20px 18px}
+  .news{grid-template-columns:96px minmax(0,1fr)}
+  .news img{width:96px}
+  .update-list li{grid-template-columns:52px minmax(0,1fr);gap:10px}
+  .up-badge{display:none}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .announce{font-size:11.5px;gap:8px;justify-content:flex-start;overflow-x:auto}
+  .announce::-webkit-scrollbar{display:none}
+  .search-box{display:none}
+  .to-top{right:12px;bottom:12px;width:38px;height:38px}
+  .cmp{font-size:12.5px}
+}
+@media (max-width:400px){
+  .brand-text{font-size:17px}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce" role="status">
+    <span class="ann-tag">本周更新</span>
+    <span>新增 <b>9 家</b>烧肉店实地实录，<b>「和牛十二部位」</b>系列第 6 集上线</span>
+    <span class="dot" aria-hidden="true"></span>
+    <span>11 月 28 日 炭火温度实测数据已发布</span>
+    <a href="#updates">查看更新</a>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="日日烧 首页">
+        <svg viewBox="0 0 48 48" role="img" aria-label="日日烧 炭火标志">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ff9a5c"/>
+              <stop offset="1" stop-color="#d3481c"/>
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="22" fill="none" stroke="#4a382e" stroke-width="2"/>
+          <path d="M24 11c4.6 5.2 8.4 8.7 8.4 14.2 0 5.4-3.8 9.3-8.4 9.3s-8.4-3.9-8.4-9.3C15.6 19.7 19.4 16.2 24 11z" fill="url(#lg)"/>
+          <path d="M24 21.5c2.3 2.6 4 4.4 4 7.1 0 2.7-1.8 4.6-4 4.6s-4-1.9-4-4.6c0-2.7 1.7-4.5 4-7.1z" fill="#ffe0c4"/>
+          <path d="M10 36h28" stroke="#4a382e" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">日日<em>烧</em></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#overview">烧肉概览</a>
+        <a href="#picks">精选实录</a>
+        <a href="#updates">最新更新</a>
+        <a href="#cats">部位分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">吃法路径</a>
+        <a href="#faq">常见问题</a>
+        <a href="#rank">店铺榜单</a>
+      </nav>
+
+      <div class="head-actions">
+        <form class="search-box" role="search" onsubmit="return false;">
+          <input id="siteSearch" type="search" placeholder="搜部位 / 店铺 / 吃法" aria-label="站内搜索">
+          <button type="button" id="searchBtn" aria-label="搜索">🔍</button>
+        </form>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+        <button class="btn-ghost" type="button" id="favBtn">收藏夹 · 0</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="wrap" id="top">
+  <div class="layout">
+
+    <!-- ============ 左频道栏 ============ -->
+    <aside class="chan-col" aria-label="频道索引">
+      <div class="chan-sticky">
+        <div class="side-card">
+          <p class="side-title">频道索引</p>
+          <ul class="chan-list">
+            <li><a href="#overview">烧肉概览 <span class="cnt">01</span></a></li>
+            <li><a href="#picks">探店实录 <span class="cnt">24</span></a></li>
+            <li><a href="#updates">本周更新 <span class="cnt">09</span></a></li>
+            <li><a href="#cats">部位分类 <span class="cnt">12</span></a></li>
+            <li><a href="#deep">深度解析 <span class="cnt">05</span></a></li>
+            <li><a href="#guide">吃法路径 <span class="cnt">06</span></a></li>
+            <li><a href="#faq">常见问题 <span class="cnt">06</span></a></li>
+            <li><a href="#comments">食客评论 <span class="cnt">16</span></a></li>
+            <li><a href="#news">烧肉资讯 <span class="cnt">06</span></a></li>
+            <li><a href="#related">延伸方向 <span class="cnt">08</span></a></li>
+            <li><a href="#rank">店铺榜单 <span class="cnt">10</span></a></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <p class="side-title">拍摄说明</p>
+          <p class="side-note">所有探店实录均为实地拍摄，炭火温度、上菜顺序与人均消费按当日实测记录。</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ============ 主内容 ============ -->
+    <main class="main-col">
+
+      <!-- 首屏 -->
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-tag">日式烧肉 · 炭火实录</span>
+            <h1 id="pageTitle">日日烧</h1>
+            <p class="hero-desc">
+              一档把镜头架在烤网旁边的烧肉内容品牌。<b>和牛十二部位</b>逐一切开讲清楚，
+              全国 <b>24 家</b>烧肉店按人均与火候实测记录，酱汁、配酒、上菜顺序都有具体结论。
+              适合想认真吃一顿好烧肉、不想再靠运气点单的人。
+            </p>
+            <div class="hero-cta">
+              <a class="btn-primary" href="#picks">看探店实录</a>
+              <a class="btn-line" href="#deep">先读部位解析</a>
+            </div>
+            <div class="hero-stats">
+              <div><b>12</b>和牛部位</div>
+              <div><b>24</b>探店实录</div>
+              <div><b>9</b>本周更新</div>
+              <div><b>4.8</b>食客评分</div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 240 260" role="presentation">
+              <defs>
+                <linearGradient id="grill" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3b2b22"/>
+                  <stop offset="1" stop-color="#241a15"/>
+                </linearGradient>
+                <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0" stop-color="#e8642f"/>
+                  <stop offset="1" stop-color="#ffc46b"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="120" cy="228" rx="86" ry="14" fill="#0d0a09" opacity=".7"/>
+              <rect x="34" y="150" width="172" height="60" rx="14" fill="url(#grill)" stroke="#4a382e" stroke-width="2"/>
+              <g stroke="#584337" stroke-width="3" stroke-linecap="round">
+                <line x1="52" y1="164" x2="188" y2="164"/>
+                <line x1="52" y1="180" x2="188" y2="180"/>
+                <line x1="52" y1="196" x2="188" y2="196"/>
+              </g>
+              <path d="M120 46c16 18 30 30 30 50 0 19-13 33-30 33s-30-14-30-33c0-20 14-32 30-50z" fill="url(#flame)" opacity=".92"/>
+              <path d="M120 82c8 9 14 15 14 25 0 9-6 16-14 16s-14-7-14-16c0-10 6-16 14-25z" fill="#ffe6c9"/>
+              <g fill="#d9a441" opacity=".85">
+                <circle cx="66" cy="70" r="2.4"/>
+                <circle cx="186" cy="58" r="2"/>
+                <circle cx="200" cy="112" r="2.6"/>
+                <circle cx="46" cy="118" r="2"/>
+              </g>
+              <rect x="88" y="124" width="64" height="18" rx="9" fill="#7a3f2a" stroke="#a95a3c" stroke-width="1.5"/>
+              <path d="M96 133h48" stroke="#c97a55" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1 概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">OVERVIEW</span>
+            <h2>日日烧关注的日式烧肉世界</h2>
+          </div>
+          <span class="sub">约 420 字</span>
+        </div>
+        <div class="overview">
+          <p>
+            日式烧肉与韩式烤肉最直观的差别在切工与调味：<strong>和牛部位切得薄、上桌前刷酱或只撒盐</strong>，
+            靠炭火短时间高温把油脂逼出来，一片肉在网上的时间通常不超过二十秒。
+            真正决定一顿烧肉水平的，是部位选择、炭种、火候节奏和酱汁四条线。
+          </p>
+          <p>
+            部位方向上，<strong>牛舌、横膈膜、肋眼盖、牛小排、板腱、沙朗</strong>是烧肉店菜单的骨架，
+            近年<strong>牛舌根</strong>与<strong>羽下肉</strong>被单独拆出来卖，价格差能到三倍。
+            炭种上，备长炭温度高、烟少，适合薄切；机制炭便宜但火力不稳，多见于自助店。
+            火候节奏讲究「先瘦后肥、先盐后酱」，把油脂重的部位放后面，避免烤网积油起火。
+          </p>
+          <p>
+            酱汁是另一条分水岭：<strong>盐味、柠檬汁、蒜味酱油、味噌酱</strong>四种基本盘之外，
+            不少店会自制<strong>葱盐酱</strong>或<strong>山葵盐</strong>。配酒方面，<strong>highball 与梅酒</strong>
+            是烧肉酒场的默认组合，清酒则更看具体酒米与温度。日日烧的探店实录会把这些变量逐项记录下来，
+            连同人均消费、上菜顺序和当日的炭火温度一并给出。
+          </p>
+        </div>
+      </section>
+
+      <!-- 2 精选内容 -->
+      <section class="section" id="picks">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">PICKS</span>
+            <h2>精选探店实录与部位专题</h2>
+          </div>
+          <span class="sub">9 条</span>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-gyutan01/400/300" width="400" height="300" loading="lazy" alt="厚切牛舌根炭烤特写">
+              <figcaption>部位专题</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>厚切牛舌根：为什么一片能卖 68 元</h3>
+              <div class="tags"><span class="tag">牛舌根</span><span class="tag">厚切</span><span class="tag hot">本周热</span></div>
+              <p class="desc">从舌根到舌尖的纤维差异讲清楚，附三家常店的实际厚度与烤制秒数，帮你判断这一片值不值这个价。</p>
+              <div class="card-foot"><span>时长 14:20</span><span class="score">4.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-harami02/400/300" width="400" height="300" loading="lazy" alt="横膈膜切片摆盘">
+              <figcaption>部位专题</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>横膈膜：烧肉店的隐藏性价比之王</h3>
+              <div class="tags"><span class="tag">横膈膜</span><span class="tag">盐味</span><span class="tag">性价比</span></div>
+              <p class="desc">纤维粗但油花密，腌制与不腌制差别明显。实测四家店的横膈膜出品，给出点单时的判断顺序。</p>
+              <div class="card-foot"><span>时长 11:05</span><span class="score">4.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-tokyo03/400/300" width="400" height="300" loading="lazy" alt="东京烧肉店炭火烤网">
+              <figcaption>探店实录</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>东京中野·炭火和牛小店实地记录</h3>
+              <div class="tags"><span class="tag">东京</span><span class="tag">备长炭</span><span class="tag">人均 380</span></div>
+              <p class="desc">八个座位、一位主厨、只做当天到货的部位。记录了完整的上菜顺序与每片肉的烤制时间。</p>
+              <div class="card-foot"><span>时长 18:40</span><span class="score">4.7</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-sauce04/400/300" width="400" height="300" loading="lazy" alt="烧肉酱汁与蘸料小碟">
+              <figcaption>调味实验室</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>葱盐酱、山葵盐、蒜味酱油怎么配部位</h3>
+              <div class="tags"><span class="tag">葱盐酱</span><span class="tag">山葵盐</span><span class="tag">调味</span></div>
+              <p class="desc">把四种常见蘸料和六个部位做交叉搭配，找出哪种组合会盖掉肉味，哪种刚好提香。</p>
+              <div class="card-foot"><span>时长 09:30</span><span class="score">4.6</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-ribcap05/400/300" width="400" height="300" loading="lazy" alt="肋眼盖肉油花近景">
+              <figcaption>部位专题</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>肋眼盖：油花最密的那一片怎么烤不腻</h3>
+              <div class="tags"><span class="tag">肋眼盖</span><span class="tag">油花</span><span class="tag">火候</span></div>
+              <p class="desc">油花密度高，最容易一口香两口腻。给出三次翻面的时机与配柠檬汁的比例建议。</p>
+              <div class="card-foot"><span>时长 12:15</span><span class="score">4.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-shanghai06/400/300" width="400" height="300" loading="lazy" alt="上海烧肉酒场吧台">
+              <figcaption>探店实录</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>上海静安·烧肉酒场深夜档实录</h3>
+              <div class="tags"><span class="tag">上海</span><span class="tag">酒场</span><span class="tag">人均 260</span></div>
+              <p class="desc">晚上十点后菜单会换一批下酒部位，记录了 highball 与牛小排的实际搭配感受。</p>
+              <div class="card-foot"><span>时长 16:50</span><span class="score">4.5</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-charcoal07/400/300" width="400" height="300" loading="lazy" alt="备长炭与机制炭对比">
+              <figcaption>器材实测</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>备长炭与机制炭：同一片牛舌的两种结果</h3>
+              <div class="tags"><span class="tag">备长炭</span><span class="tag">机制炭</span><span class="tag">温度实测</span></div>
+              <p class="desc">用红外测温记录两种炭的升温曲线，看表面焦化与内部熟度的差别到底有多大。</p>
+              <div class="card-foot"><span>时长 13:10</span><span class="score">4.7</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-karubi08/400/300" width="400" height="300" loading="lazy" alt="牛小排切面与烤制">
+              <figcaption>部位专题</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>牛小排：从腌制到上桌的四十分钟</h3>
+              <div class="tags"><span class="tag">牛小排</span><span class="tag">腌制</span><span class="tag">入门部位</span></div>
+              <p class="desc">最常被点也最容易做砸的部位。拆解腌料比例、静置时间与烤网位置的三个变量。</p>
+              <div class="card-foot"><span>时长 10:45</span><span class="score">4.6</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/ririshao-sake09/400/300" width="400" height="300" loading="lazy" alt="清酒与烧肉配餐">
+              <figcaption>配酒笔记</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>烧肉配酒：highball、梅酒、清酒怎么选</h3>
+              <div class="tags"><span class="tag">highball</span><span class="tag">梅酒</span><span class="tag">清酒</span></div>
+              <p class="desc">按油脂浓度分组测试三种酒，给出「重油花配气泡、轻部位配清酒」的具体判断依据。</p>
+              <div class="card-foot"><span>时长 08:55</span><span class="score">4.5</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="section" id="updates">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">UPDATES</span>
+            <h2>本周更新与上线动态</h2>
+          </div>
+          <span class="sub">10 条</span>
+        </div>
+        <ul class="update-list">
+          <li><span class="up-time">11-29</span><span><span class="up-name">和牛十二部位·第 6 集</span><span class="up-desc">板腱与羽下肉对照解析已上线</span></span><span class="up-badge new">新上线</span></li>
+          <li><span class="up-time">11-28</span><span><span class="up-name">炭火温度实测数据</span><span class="up-desc">备长炭与机制炭升温曲线公开</span></span><span class="up-badge new">数据</span></li>
+          <li><span class="up-time">11-28</span><span><span class="up-name">大阪难波·烧肉店实录</span><span class="up-desc">第 3 家分店拍摄完成，待剪辑</span></span><span class="up-badge">预告</span></li>
+          <li><span class="up-time">11-27</span><span><span class="up-name">葱盐酱配方视频</span><span class="up-desc">第 8 版比例调整，盐度下调 12%</span></span><span class="up-badge new">更新</span></li>
+          <li><span class="up-time">11-26</span><span><span class="up-name">北京朝阳·牛舌专门店</span><span class="up-desc">厚切牛舌根实测补拍完成</span></span><span class="up-badge">补拍</span></li>
+          <li><span class="up-time">11-25</span><span><span class="up-name">烧肉店榜单 11 月版</span><span class="up-desc">前十名中两家新入榜，一家跌出</span></span><span class="up-badge new">榜单</span></li>
+          <li><span class="up-time">11-24</span><span><span class="up-name">横膈膜腌制对比</span><span class="up-desc">四种腌料时长对照实验发布</span></span><span class="up-badge">实验</span></li>
+          <li><span class="up-time">11-23</span><span><span class="up-name">食客评论精选第 12 期</span><span class="up-desc">收录 16 条关于火候的真实反馈</span></span><span class="up-badge">社区</span></li>
+          <li><span class="up-time">11-22</span><span><span class="up-name">首尔弘大·韩牛烧肉</span><span class="up-desc">与日式烧肉的切工差异对比开拍</span></span><span class="up-badge">开拍</span></li>
+          <li><span class="up-time">11-21</span><span><span class="up-name">烧肉入门问答合集</span><span class="up-desc">新增 6 个高频问题与解答</span></span><span class="up-badge">更新</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="section" id="cats">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">CATEGORIES</span>
+            <h2>按部位与场景分类</h2>
+          </div>
+          <span class="sub">点击筛选</span>
+        </div>
+        <div class="cat-bar" id="catBar" role="group" aria-label="分类筛选">
+          <button class="cat-btn active" data-cat="all" type="button">全部</button>
+          <button class="cat-btn" data-cat="beef" type="button">和牛部位</button>
+          <button class="cat-btn" data-cat="grill" type="button">炭火烤制</button>
+          <button class="cat-btn" data-cat="sauce" type="button">酱汁调味</button>
+          <button class="cat-btn" data-cat="drink" type="button">配酒搭配</button>
+          <button class="cat-btn" data-cat="shop" type="button">店铺探店</button>
+          <button class="cat-btn" data-cat="price" type="button">人均与性价比</button>
+          <button class="cat-btn" data-cat="beginner" type="button">新手入门</button>
+        </div>
+        <div class="filter-grid" id="filterGrid">
+          <div class="filter-item" data-cat="beef"><h3>和牛部位</h3><p>牛舌根、横膈膜、肋眼盖、牛小排、板腱、沙朗等 12 个部位的切工与火候。</p></div>
+          <div class="filter-item" data-cat="grill"><h3>炭火烤制</h3><p>备长炭与机制炭的温差、翻面时机、烤网清洁与起火处理。</p></div>
+          <div class="filter-item" data-cat="sauce"><h3>酱汁调味</h3><p>盐味、柠檬汁、蒜味酱油、味噌酱、葱盐酱、山葵盐的实际配比。</p></div>
+          <div class="filter-item" data-cat="drink"><h3>配酒搭配</h3><p>highball、梅酒、清酒与不同油脂浓度部位的分组搭配建议。</p></div>
+          <div class="filter-item" data-cat="shop"><h3>店铺探店</h3><p>东京、大阪、上海、北京等地 24 家烧肉店的实地拍摄记录。</p></div>
+          <div class="filter-item" data-cat="price"><h3>人均与性价比</h3><p>按人均 150、260、380、600 四档拆解，看钱花在哪个部位上。</p></div>
+          <div class="filter-item" data-cat="beginner"><h3>新手入门</h3><p>第一次吃日式烧肉的点单顺序、上菜节奏与常见踩坑。</p></div>
+          <div class="filter-item" data-cat="beef"><h3>稀有部位</h3><p>羽下肉、牛舌根、肋眼盖等单店限量部位的到货规律与价格。</p></div>
+        </div>
+        <p class="empty-tip" id="emptyTip">该分类下暂无条目，换个分类试试。</p>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="section" id="deep">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">IN DEPTH</span>
+            <h2>部位、火候与价格的对应关系</h2>
+          </div>
+          <span class="sub">约 460 字</span>
+        </div>
+        <div class="article">
+          <p>
+            一顿烧肉的价格差距，八成来自部位选择，两成来自炭与手艺。把这两条线拆开看，点单时就不容易被菜单上的名词牵着走。
+          </p>
+
+          <h3>薄切与厚切：决定的是时间，不是等级</h3>
+          <p>
+            薄切适合油花密的部位，比如肋眼盖和沙朗，一片在高温炭上十几秒就能出焦边；
+            厚切多用纤维粗的部位，像牛舌根和板腱，需要更长的受热时间把内部带到半熟。
+            厚切并不等于更高级，同一块肉切薄了反而更容易烤过头。
+          </p>
+
+          <h3>四个常见部位的横向对比</h3>
+          <table class="cmp">
+            <thead>
+              <tr><th>部位</th><th>纤维与油花</th><th>建议切法</th><th>常见单价</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>牛舌根</td><td>纤维紧、油花少</td><td>厚切 8—10mm</td><td>58—88 元 / 片</td></tr>
+              <tr><td>横膈膜</td><td>纤维粗、油花中等</td><td>薄切或条状</td><td>88—128 元 / 份</td></tr>
+              <tr><td>肋眼盖</td><td>油花最密</td><td>薄切 3—4mm</td><td>108—168 元 / 份</td></tr>
+              <tr><td>牛小排</td><td>油花均匀、筋膜多</td><td>中厚切带骨</td><td>68—98 元 / 份</td></tr>
+            </tbody>
+          </table>
+
+          <h3>炭火温度与翻面次数的实际影响</h3>
+          <p>
+            实测中，备长炭点燃后 25 分钟进入 780℃ 左右的高温区，机制炭稳定在 550℃ 上下。
+            同一片 4mm 肋眼盖，高温区只需翻一次，低温区要翻两次才能出同样的焦化。
+            翻面次数越多，肉汁流失越明显，这也是很多自助店牛小排偏干的原因。
+          </p>
+
+          <div class="callout">
+            判断标准很简单：<b>上桌时肉片表面有轻微回温、不出血水</b>，说明切后静置到位；
+            如果一上桌就渗水，多半是冷藏取出后没有回温，烤出来容易老。
+          </div>
+
+          <h3>价格分层怎么读</h3>
+          <ul>
+            <li><b>人均 150—200 元：</b>以牛小排、猪颈肉、鸡腿肉为主，酱汁偏重，适合聚餐。</li>
+            <li><b>人均 260—380 元：</b>出现横膈膜、板腱、部分厚切牛舌，炭火多为混合炭。</li>
+            <li><b>人均 600 元以上：</b>和牛肋眼盖、牛舌根、羽下肉单点，配师傅代烤。</li>
+          </ul>
+          <p>
+            价格往上走，真正变化的是部位稀有度和代烤服务，不是「肉更好吃」这么笼统。
+            同一家店点两份 260 元档的部位，往往比一份 600 元的部位更能吃出差异。
+          </p>
+        </div>
+      </section>
+
+      <!-- 6 体验路径 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">GUIDE</span>
+            <h2>第一次吃日式烧肉的消费路径</h2>
+          </div>
+          <span class="sub">6 步</span>
+        </div>
+        <ol class="steps">
+          <li><b>先定人均，再看菜单结构</b>人均 200 以内优先看牛小排与鸡腿肉；300 以上再考虑横膈膜与厚切牛舌。</li>
+          <li><b>从盐味部位开场</b>牛舌根、板腱这类清淡部位先烤，避免酱汁把味觉提前压住。</li>
+          <li><b>观察炭火颜色</b>炭面泛白灰、无明火是合适温度；出现明火先用夹子把油滴位置挪开。</li>
+          <li><b>油脂重的部位放到中后段</b>肋眼盖、沙朗安排在第 4 到第 6 片，此时味觉还清醒，也不至于腻。</li>
+          <li><b>配酒跟着油脂走</b>重油花配 highball 或气泡水，轻部位配清酒，梅酒适合收尾。</li>
+          <li><b>用主食判断这家店的水平</b>拌饭、冷面、汤饭做得好不好，通常和肉的处理水准一致。</li>
+        </ol>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="section faq" id="faq">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">FAQ</span>
+            <h2>烧肉常见问题</h2>
+          </div>
+          <span class="sub">6 问</span>
+        </div>
+
+        <details open>
+          <summary>第一次吃日式烧肉，从哪个部位开始点比较好？</summary>
+          <p class="ans">建议从盐味牛舌或板腱开场，油脂轻、味道干净，能先建立对这家店火候的判断。第二片再上牛小排，最后才点肋眼盖这类重油花部位。</p>
+        </details>
+        <details>
+          <summary>厚切牛舌根和普通牛舌片有什么区别？</summary>
+          <p class="ans">牛舌根位于舌的后段，纤维更紧、含水量高，厚切后能烤出外焦内嫩的口感；普通牛舌片多取自中前段，薄切快烤，价格通常只有牛舌根的三分之一。</p>
+        </details>
+        <details>
+          <summary>横膈膜为什么有的店腌制、有的店只撒盐？</summary>
+          <p class="ans">横膈膜纤维粗、筋膜多，腌制能软化口感并压住内脏味；只撒盐的做法更考验肉的新鲜度和烤制手法，通常出现在对货源有把握的店。</p>
+        </details>
+        <details>
+          <summary>烧肉店的备长炭和普通机制炭，吃得出差别吗？</summary>
+          <p class="ans">吃得出。备长炭温度更高、燃烧稳定，薄切肉能快速出焦边而内部不柴；机制炭火力波动大，容易出现外熟内生，尤其影响厚切部位。</p>
+        </details>
+        <details>
+          <summary>人均 300 元和 600 元的烧肉店，差别主要在哪些方面？</summary>
+          <p class="ans">主要差在部位稀有度、切工精度和是否提供代烤。600 元档常见牛舌根、羽下肉等单点部位，并配有师傅掌控火候；300 元档以横膈膜、板腱、牛小排为主。</p>
+        </details>
+        <details>
+          <summary>吃烧肉配什么酒比较合适？</summary>
+          <p class="ans">油脂重的部位配 highball 或气泡饮，气泡能清口；清淡部位配清酒更合适；梅酒甜度高，适合放在最后收尾，不适合全程搭配。</p>
+        </details>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">COMMUNITY</span>
+            <h2>食客评论</h2>
+          </div>
+          <span class="sub">16 条</span>
+        </div>
+        <div class="comment-grid">
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c4501f">炭</span><span class="cmt-name">炭火老张</span><span class="cmt-meta">11-28</span></div><p>照着<span class="ref">横膈膜</span>那期去点，确实比牛小排更有嚼头。就是腌制那家偏咸，下次换只撒盐的试试。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7a5c2e">牛</span><span class="cmt-name">牛舌爱好者</span><span class="cmt-meta">11-28</span></div><p>厚切牛舌根 68 元一片我一开始也觉得贵，看完切工对比就理解了，舌根那段的纤维确实不一样。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3f6b4a">和</span><span class="cmt-name">和牛小白</span><span class="cmt-meta">11-27</span></div><p>第一次去烧肉店完全不会点，看完入门那篇按顺序点，没踩坑。肋眼盖确实容易腻，配柠檬汁好很多。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#5a4a7a">静</span><span class="cmt-name">静安夜归人</span><span class="cmt-meta">11-27</span></div><p>上海那家深夜档去过，十点后菜单确实换了，不过 highball 的气泡偏弱，个人觉得一般。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a3a3a">酱</span><span class="cmt-name">酱汁控阿May</span><span class="cmt-meta">11-26</span></div><p>葱盐酱那期比例我照着做了，盐度下调后更百搭，配板腱特别合适，家里烤也适用。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2f5f6b">炭</span><span class="cmt-name">炭种研究员</span><span class="cmt-meta">11-26</span></div><p>备长炭和机制炭的温差数据挺有用，780 度和 550 度确实能解释为什么自助店厚切总是烤不透。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6b4a2f">东</span><span class="cmt-name">东京出差党</span><span class="cmt-meta">11-25</span></div><p>中野那家八个座位的店我预约过，和视频里一致。上菜顺序很快，得自己控制节奏，不然肉堆着就凉了。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4a5a8a">羽</span><span class="cmt-name">羽下肉信徒</span><span class="cmt-meta">11-25</span></div><p>羽下肉被单独拆出来卖之后价格涨得快，现在一份快赶上肋眼盖了，性价比没以前高。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a6b2f">清</span><span class="cmt-name">清酒配烧肉</span><span class="cmt-meta">11-24</span></div><p>配酒那期说得中肯，重油花配 highball 确实比清酒更清口。不过纯米大吟酿配牛舌也不错，看个人。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3a6b5a">板</span><span class="cmt-name">板腱一号</span><span class="cmt-meta">11-24</span></div><p>板腱中间那条筋处理得好不好，基本能看出这家店的刀工，视频里这个点提得很实在。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7a3a5a">首</span><span class="cmt-name">首尔留学生</span><span class="cmt-meta">11-23</span></div><p>韩牛和和牛的对比什么时候出？等这期很久了，切工差异应该挺明显。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#5a6b3a">预</span><span class="cmt-name">预算敏感型</span><span class="cmt-meta">11-23</span></div><p>人均 260 那档的分析很实用，两个人点三份部位加一个主食，确实比硬点一份高价肉吃得舒服。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a5a2f">火</span><span class="cmt-name">火候强迫症</span><span class="cmt-meta">11-22</span></div><p>翻面次数那段讲得对，我以前一直翻，肉汁全流失了。现在只翻一次，口感差别很大。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2f4a7a">大</span><span class="cmt-name">大阪烧肉控</span><span class="cmt-meta">11-22</span></div><p>难波那家预告说有三家分店，希望讲讲分店之间出品是否一致，这个信息比较关键。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6b3a3a">梅</span><span class="cmt-name">梅酒加冰</span><span class="cmt-meta">11-21</span></div><p>梅酒收尾这个建议我认同，前面喝梅酒太甜，后面几片肉完全吃不出区别了。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3a7a6b">榜</span><span class="cmt-name">榜单观察员</span><span class="cmt-meta">11-21</span></div><p>11 月榜单里有两家新入榜的，其中一家我吃过，火候稳定但服务一般，进前十有点意外。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">NEWS</span>
+            <h2>烧肉资讯</h2>
+          </div>
+          <span class="sub">6 条</span>
+        </div>
+        <div class="news-list">
+          <article class="news">
+            <img src="https://picsum.photos/seed/ririshao-news01/600/400" width="600" height="400" loading="lazy" alt="烧肉店菜单与和牛部位展示">
+            <div class="news-body">
+              <span class="news-date">2026-11-28</span>
+              <h3>多家烧肉店将牛舌根单独列为主推部位</h3>
+              <p>菜单结构调整后，牛舌根从拼盘里独立出来单点，价格区间集中在 58 至 88 元。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/ririshao-news02/600/400" width="600" height="400" loading="lazy" alt="备长炭燃烧状态">
+            <div class="news-body">
+              <span class="news-date">2026-11-26</span>
+              <h3>备长炭采购价上涨，部分门店改用混合炭</h3>
+              <p>为控制成本，一些中档烧肉店改为备长炭打底加机制炭续火，出品稳定性出现波动。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/ririshao-news03/600/400" width="600" height="400" loading="lazy" alt="烧肉酒场吧台与酒单">
+            <div class="news-body">
+              <span class="news-date">2026-11-24</span>
+              <h3>烧肉酒场深夜档增加，highball 销量上升</h3>
+              <p>多家门店把营业时间延后至凌晨，下酒部位与气泡饮组合成为新的点单主流。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/ririshao-news04/600/400" width="600" height="400" loading="lazy" alt="厚切牛舌摆盘">
+            <div class="news-body">
+              <span class="news-date">2026-11-22</span>
+              <h3>厚切牛舌做法在社交平台走热</h3>
+              <p>家庭烤盘复刻厚切牛舌的内容增多，讨论集中在回温时间与翻面时机两个细节。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/ririshao-news05/600/400" width="600" height="400" loading="lazy" alt="烧肉店预约系统界面">
+            <div class="news-body">
+              <span class="news-date">2026-11-20</span>
+              <h3>热门烧肉店预约周期延长至三周</h3>
+              <p>周末档位紧张，部分门店开放了当日少量吧台位，实际到店等候时间反而缩短。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/ririshao-news06/600/400" width="600" height="400" loading="lazy" alt="烧肉调味料与蘸碟">
+            <div class="news-body">
+              <span class="news-date">2026-11-18</span>
+              <h3>葱盐酱配方在家庭场景中被反复调整</h3>
+              <p>盐度下调、加入少量柠檬皮的做法受到欢迎，配清淡部位的评价明显好于传统配方。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="section" id="related">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">RELATED</span>
+            <h2>延伸方向</h2>
+          </div>
+          <span class="sub">8 个</span>
+        </div>
+        <div class="rel-tags">
+          <a href="#deep">羽下肉与板腱的差别</a>
+          <a href="#guide">烧肉点单顺序</a>
+          <a href="#cats">稀有部位到货规律</a>
+          <a href="#picks">葱盐酱家庭复刻</a>
+          <a href="#news">烧肉店预约策略</a>
+          <a href="#faq">清酒与 highball 怎么选</a>
+          <a href="#rank">人均 260 元档店铺</a>
+          <a href="#overview">韩式烤肉与日式烧肉对比</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="section" id="rank">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">RANKING</span>
+            <h2>11 月烧肉店铺热度榜</h2>
+          </div>
+          <span class="sub">10 家</span>
+        </div>
+        <ol class="rank-list">
+          <li><span class="rank-no">1</span><span class="rank-name"><b>东京中野·炭火和牛</b><span>备长炭 · 人均 380</span></span><span class="rank-bar"><i style="width:96%"></i></span></li>
+          <li><span class="rank-no">2</span><span class="rank-name"><b>上海静安·烧肉酒场</b><span>深夜档 · 人均 260</span></span><span class="rank-bar"><i style="width:91%"></i></span></li>
+          <li><span class="rank-no">3</span><span class="rank-name"><b>北京朝阳·牛舌专门店</b><span>厚切牛舌根 · 人均 320</span></span><span class="rank-bar"><i style="width:88%"></i></span></li>
+          <li><span class="rank-no">4</span><span class="rank-name"><b>大阪难波·本格烧肉</b><span>混合炭 · 人均 240</span></span><span class="rank-bar"><i style="width:83%"></i></span></li>
+          <li><span class="rank-no">5</span><span class="rank-name"><b>广州天河·和牛小馆</b><span>羽下肉 · 人均 420</span></span><span class="rank-bar"><i style="width:79%"></i></span></li>
+          <li><span class="rank-no">6</span><span class="rank-name"><b>成都锦江·炭火烧肉</b><span>横膈膜 · 人均 210</span></span><span class="rank-bar"><i style="width:74%"></i></span></li>
+          <li><span class="rank-no">7</span><span class="rank-name"><b>首尔弘大·韩牛烤肉</b><span>韩牛肋眼 · 人均 360</span></span><span class="rank-bar"><i style="width:70%"></i></span></li>
+          <li><span class="rank-no">8</span><span class="rank-name"><b>深圳南山·烧肉食堂</b><span>牛小排 · 人均 180</span></span><span class="rank-bar"><i style="width:66%"></i></span></li>
+          <li><span class="rank-no">9</span><span class="rank-name"><b>杭州西湖·备长炭亭</b><span>板腱 · 人均 290</span></span><span class="rank-bar"><i style="width:61%"></i></span></li>
+          <li><span class="rank-no">10</span><span class="rank-name"><b>南京鼓楼·烧肉小酒馆</b><span>配酒套餐 · 人均 230</span></span><span class="rank-bar"><i style="width:57%"></i></span></li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- ============ 右侧栏 ============ -->
+    <aside class="right-col" aria-label="辅助信息">
+      <div class="side-card">
+        <p class="side-title">本周热看</p>
+        <ol class="hot-list">
+          <li><a href="#picks">厚切牛舌根：一片 68 元值不值<span class="hl-tag">部位专题 · 4.9</span></a></li>
+          <li><a href="#deep">炭火温度实测：780℃ 与 550℃<span class="hl-tag">器材实测 · 4.8</span></a></li>
+          <li><a href="#picks">横膈膜的隐藏性价比<span class="hl-tag">部位专题 · 4.8</span></a></li>
+          <li><a href="#guide">第一次吃烧肉的点单顺序<span class="hl-tag">入门 · 4.7</span></a></li>
+          <li><a href="#picks">葱盐酱与山葵盐怎么配<span class="hl-tag">调味 · 4.6</span></a></li>
+          <li><a href="#rank">11 月店铺热度榜<span class="hl-tag">榜单 · 每日更新</span></a></li>
+        </ol>
+      </div>
+
+      <div class="side-card">
+        <p class="side-title">更新节奏</p>
+        <ul class="timeline">
+          <li><time>11-29</time>和牛十二部位 第 6 集上线</li>
+          <li><time>11-28</time>炭火温度实测数据公开</li>
+          <li><time>11-25</time>11 月店铺榜单更新</li>
+          <li><time>11-22</time>韩牛与和牛对比开拍</li>
+          <li><time>11-18</time>葱盐酱配方第 8 版</li>
+        </ul>
+      </div>
+
+      <div class="quote-card">
+        <p>炭火不会骗人，一片肉在网上的二十秒，比菜单上写多少字都清楚。</p>
+        <cite>—— 日日烧 主理人 · 第 6 集片尾</cite>
+      </div>
+
+      <div class="side-card" style="margin-top:16px">
+        <p class="side-title">搜索提示</p>
+        <p class="side-note">试试输入「牛舌」「横膈膜」「备长炭」「葱盐酱」，可直接定位到对应条目。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 48 48" role="img" aria-label="日日烧 炭火标志">
+            <circle cx="24" cy="24" r="22" fill="none" stroke="#4a382e" stroke-width="2"/>
+            <path d="M24 11c4.6 5.2 8.4 8.7 8.4 14.2 0 5.4-3.8 9.3-8.4 9.3s-8.4-3.9-8.4-9.3C15.6 19.7 19.4 16.2 24 11z" fill="#d3481c"/>
+            <path d="M24 21.5c2.3 2.6 4 4.4 4 7.1 0 2.7-1.8 4.6-4 4.6s-4-1.9-4-4.6c0-2.7 1.7-4.5 4-7.1z" fill="#ffe0c4"/>
+          </svg>
+          <span>日日烧</span>
+        </div>
+        <p class="foot-desc">把镜头架在烤网旁边的烧肉内容品牌。部位解析、炭火实测、店铺探店与配酒笔记，按具体数据记录。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#picks">探店实录</a></li>
+          <li><a href="#cats">部位分类</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">吃法路径</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区与数据</h4>
+        <ul>
+          <li><a href="#comments">食客评论</a></li>
+          <li><a href="#rank">店铺榜单</a></li>
+          <li><a href="#news">烧肉资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>说明</h4>
+        <ul>
+          <li><a href="#overview">内容范围</a></li>
+          <li><a href="#updates">更新节奏</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 日日烧 · 内容均为实地拍摄与实测记录，条目信息可能随门店调整变化。</p>
+      <p>人均价格为拍摄当日实测，评分来自食客评论汇总。</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="返回顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var favCount = 0;
+  favBtn.addEventListener('click', function(){
+    favCount++;
+    favBtn.textContent = '收藏夹 · ' + favCount;
+  });
+
+  // 分类筛选
+  var catBar = document.getElementById('catBar');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#filterGrid .filter-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  catBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.cat-btn');
+    if(!btn) return;
+    var cat = btn.getAttribute('data-cat');
+    Array.prototype.forEach.call(catBar.querySelectorAll('.cat-btn'), function(b){
+      b.classList.toggle('active', b === btn);
+    });
+    var visible = 0;
+    items.forEach(function(it){
+      var match = (cat === 'all') || it.getAttribute('data-cat') === cat;
+      it.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  });
+
+  // 本地搜索
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){ window.scrollTo({top:0, behavior:'smooth'}); return; }
+    var candidates = document.querySelectorAll('h1,h2,h3,.filter-item h3,.faq summary,.rel-tags a,.up-name,.rank-name b');
+    var found = null;
+    for(var i=0;i<candidates.length;i++){
+      var txt = (candidates[i].textContent || '').toLowerCase();
+      if(txt.indexOf(q) !== -1){ found = candidates[i]; break; }
+    }
+    if(found){
+      var target = found.closest('section') || found;
+      if(target.id){
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      } else {
+        found.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+      found.style.transition = 'background .3s';
+    } else {
+      alert('未找到「' + input.value + '」，试试「牛舌」「横膈膜」「备长炭」「葱盐酱」。');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+})();
+</script>
+</body>
+  </html>
